@@ -1,0 +1,8 @@
+# DeepSeek Harness bundle 层：插入优联荟 MCP 连接器插件行。
+# 插件入口 index.js 会向 mcp-manager 注册服务器、向 mcp-account 注册账号区块。
+- insert:
+    - id: ylh-mcp
+      name: dsh-plugin-ylh-mcp
+      inject:
+        - mcpManager
+        - mcpAccounts

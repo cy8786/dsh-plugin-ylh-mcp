@@ -1,0 +1,33 @@
+{
+  "name": "dsh-plugin-ylh-mcp",
+  "version": "0.1.0",
+  "description": "优联荟 MCP 连接器：安装后在 DeepSeek Harness 中提供优联荟 MCP 工具，并通过浏览器 OAuth 完成授权。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1 <0.3.0"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "ylh",
+    "优联荟",
+    "connector",
+    "oauth"
+  ],
+  "license": "MIT"
+}
